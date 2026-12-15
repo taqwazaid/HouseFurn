@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme{
+    --color-primary : #1F2A3C;
+    --color-accent : #B89B5E;
+    --color-accentText : #7A6338;
+    --color-surface : #F8F6F2;
+    --font-serif : "Cormorant Garamond", serif;
+    /* للعناوين الرئيسية */
+    --font-sans : "Inter", sans-serif;
+    /* للمقالات */
+    --font-mono : "Source Code Pro", monospace;
+    /* للاكواد والارقام */
+}
+@utility contain{
+    @apply container m-auto px-2;
+}
+@utility flex_item{
+    @apply flex justify-between items-center;
+}
+@utility navStyle{
+    @apply text-primary font-sans text-base font-semibold border-b-surface inline-block;
+}
+@utility navHover{
+    @apply hover:border-b-[#B89B5E] hover:border-b transition-all duration-200 ;
+}
+@utility iconsHover{
+    @apply hover:cursor-pointer hover:scale-95 active:scale-80 transition-all duration-150;
+}
