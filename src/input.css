@@ -27,3 +27,9 @@
 @utility iconsHover{
     @apply hover:cursor-pointer hover:scale-95 active:scale-80 transition-all duration-150;
 }
+@utility explore_Hover{
+    @apply hover:bg-surface hover:border-accentText active:scale-80 hover:border-2 hover:text-accent inline-block transition-all duration-150;
+}
+@utility explore_style{
+    @apply text-white font-semibold text-lg px-8 py-4 bg-primary border-primary rounded-xs;
+}
